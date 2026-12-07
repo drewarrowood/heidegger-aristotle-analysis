@@ -1,0 +1,8 @@
+warning: mathlib: repository '/workspace/russell-lean-check/.lake/packages/mathlib' has local changes
+'Leibniz.stdPart_diff_quot_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Leibniz.stdPart_diff_quot_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Leibniz.nat_mul_epsilon_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Leibniz.ordinal_one_add_omega' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Leibniz.hyperreal_not_archimedean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Leibniz.deriv_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0

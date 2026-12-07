@@ -1,0 +1,9 @@
+warning: mathlib: repository '/workspace/russell-lean-check/.lake/packages/mathlib' has local changes
+'NewtonInfinitesimals.stdPart_square_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewtonInfinitesimals.hyperreal_not_archimedean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewtonInfinitesimals.ordinal_one_add_omega' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewtonInfinitesimals.ordinal_omega_add_one_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewtonInfinitesimals.real_slope_sq_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewtonInfinitesimals.stdPart_eq_sInf_reals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewtonInfinitesimals.parityBit_zero_or_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+done 0
