@@ -1,0 +1,17 @@
+(α : Type) → α → α : Type 1
+[(1000, 2000, 2000), (1001, 2002, 2004), (1002, 2004, 2008)]
+[(1, 1), (-2, -2), (-1, -1), (3, 3)]
+'darapti' does not depend on any axioms
+'darapti_fails_on_empty' does not depend on any axioms
+'baroco' does not depend on any axioms
+'not_all_to_some_not' depends on axioms: [propext, Classical.choice, Quot.sound]
+'em_negneg' does not depend on any axioms
+'half_implies_dne' does not depend on any axioms
+'half_implies_em' does not depend on any axioms
+'bool_em_simp' depends on axioms: [propext]
+'bool_em_plain' does not depend on any axioms
+'Classical.em' depends on axioms: [propext, Classical.choice, Quot.sound]
+'all_ind' does not depend on any axioms
+'agree_to_1000' does not depend on any axioms
+'part_at_1001' does not depend on any axioms
+'cantor_pred' does not depend on any axioms
